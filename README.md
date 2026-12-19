@@ -1,6 +1,6 @@
-Turtle FFA
+# Turtle FFA
 
-A Turtle FFA game server for Fortnite 12.41, built for up to eight players.
+A Turtle FFA game server built for up to eight players.
 
 ## Features
 
